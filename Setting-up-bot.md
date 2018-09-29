@@ -1,0 +1,2 @@
+To set up your bot you need to go to - https://discordapp.com/developers/applications/
+There, you need to follow all the step, then click `Bot`. Once you have created a bot, place in the .env file where it says your bot token.
